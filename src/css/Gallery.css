@@ -1,0 +1,169 @@
+.gallery-section {
+  width: 100%;
+  background-color: #ffffff;
+  color: #1d1d1f;
+  overflow: hidden;
+}
+
+/* ==================== PARTE SUPERIOR (FUNDO BRANCO + FOTO ORIGINAL) ==================== */
+.gallery-top {
+  width: 100%;
+  padding: 6.5rem 1.5rem;
+  background-color: #ffffff;
+}
+
+.gallery-container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.gallery-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #0066cc;
+  margin-bottom: 1rem;
+}
+
+.gallery-copy h2 {
+  font-size: clamp(2.65rem, 5.2vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.038em;
+  color: #1d1d1f;
+  margin-bottom: 1.5rem;
+}
+
+.gallery-copy p {
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: -0.012em;
+  color: #6e6e73;
+  max-width: 470px;
+}
+
+
+.gallery-portrait {
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+  margin-left: auto;
+  aspect-ratio: 1 / 1.04;
+  border-radius: 32px;
+  background-color: #f6f6f8;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+}
+
+.gallery-portrait img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+/* ==================== FAIXA AZUL INFERIOR ==================== */
+.gallery-banner {
+  width: 100%;
+  padding: 6.5rem 1.5rem;
+  background: radial-gradient(
+    circle at 50% 0%,
+    #1a8cff 0%,
+    #0071e3 50%,
+    #0058b3 100%
+  );
+  color: #ffffff;
+  text-align: center;
+}
+
+.gallery-banner-inner {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.metric-number {
+  font-size: clamp(3.25rem, 8vw, 6.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 10px 30px rgba(0, 40, 95, 0.22);
+}
+
+.metric-subtitle {
+  margin-top: 1rem;
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.metric-pills {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.metric-pill {
+  padding: 0.75rem 1.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.92);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.metric-pill:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.metric-pill strong {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* ==================== RESPONSIVO ==================== */
+@media (max-width: 900px) {
+  .gallery-top {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .gallery-container {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+    text-align: center;
+  }
+
+  .gallery-copy p {
+    margin: 0 auto;
+  }
+
+  .gallery-portrait {
+    margin: 0 auto;
+    max-width: 420px;
+  }
+}
